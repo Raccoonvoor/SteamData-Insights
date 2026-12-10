@@ -1,4 +1,7 @@
 # Trabalho Big Data 
+An End-to-End Data Engineering & Analytics Project
+
+Pipeline de Engenharia de Dados para ingestão, armazenamento e análise de dados do ecossistema Steam.
 
 **O Arquivo docker-compose.yml (A Infraestrutura)**
 
